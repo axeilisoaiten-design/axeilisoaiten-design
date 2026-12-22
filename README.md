@@ -1,18 +1,17 @@
-![Hey, I'm Leonid.](assets/profile-hero.svg)
+## hey, i'm leonid
 
-I like taking an idea far enough that someone can actually try it. Right now I’m exploring AI, automation, cybersecurity, and what it takes to turn a prototype into a product.
+I like building stuff and figuring things out along the way. I’m into AI, cybersecurity, automation, and product development.
 
-I study at RANEPA, co-build **Tavil Scale**, and help grow an AI club.
+currently:
 
-## On my workbench
+- studying at RANEPA
+- co-building Tavil Scale
+- helping grow an AI community
 
-[![VoiceDent — an MCP server for dental charting in VoiceOS](assets/voicedent.svg)](https://github.com/axeilisoaiten-design/vibecode-nights)
+## projects
 
-Pass in a tooth number and a finding, get back an editable chart for the visit.
+- [VoiceDent](https://github.com/axeilisoaiten-design/vibecode-nights) — an MCP server for dental charting in VoiceOS.
 
-## In the toolbox
+## tools
 
-[![TypeScript](assets/tech-typescript.svg)](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/server.ts)
-[![Bun](assets/tech-bun.svg)](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/bun.lock)
-[![MCP SDK](assets/tech-mcp.svg)](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/package.json)
-[![Zod](assets/tech-zod.svg)](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/package.json)
+[TypeScript](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/server.ts) · [Bun](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/bun.lock) · [MCP SDK](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/package.json) · [Zod](https://github.com/axeilisoaiten-design/vibecode-nights/blob/main/package.json)
