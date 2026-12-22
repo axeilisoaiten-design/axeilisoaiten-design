@@ -1,4 +1,4 @@
-![Hey, I'm Leonid.](assets/profile-en.svg)
+![Hey, I'm Leonid.](assets/profile-hero.svg)
 
 I like taking an idea far enough that someone can actually try it. Right now I’m exploring AI, automation, cybersecurity, and what it takes to turn a prototype into a product.
 
